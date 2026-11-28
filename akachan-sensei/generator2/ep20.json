@@ -1,0 +1,3 @@
+{"out":"ep20.mp4","title":"寝る前に「まだ遊ぶ！」の時","ng":["明るい部屋で「早く寝なさい！」","→ 遊びモードが続きやすい"],"ok":["「あと1冊読んだら寝ようね」","→ 自分で終わりにしやすい","One more book, then sleepy time."],
+"ng_clip":"/home/claude/ngok/clips/bed_ng.mp4","ng_cut":[0.5,8],"ok_clip":"/home/claude/ngok/clips/bed_ok.mp4","ok_cut":[0,8],
+"card_title":"寝る前のバトルを減らすコツ","tips":["寝る30分前から部屋を暗めに","「あと1冊」で終わりを決める","おもちゃに「おやすみ」して切りかえ"],"cta":"保存して、今夜の寝かしつけで試してね","end_en":"Good night, little train!","card_sec":3.4}
