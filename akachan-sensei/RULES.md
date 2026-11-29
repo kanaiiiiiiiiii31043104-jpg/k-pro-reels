@@ -78,3 +78,10 @@
 - note：中身は平日に作っておき、日曜にまとめてnoteの下書きへ。公開はY先生（スマホ可）。
 - Y先生は画面を見られないことがある。返事は短く記号なしで、求められたら音声ファイル（pyopenjtalk）で送る。
 - 守ること（変わらず）：ハッシュタグ5つまで、isAiGenerated true、#PR、パスワード・支払いなし、フォロー/コメント/DMはY先生。
+
+## 2026-11-29 予約の道具と上限（大事）
+- Metricool 無料は「1か月に実際に投稿できるのは20本まで」（毎月1日にリセット）。11月は使い切り、第16話は投稿されなかった（ERROR: account limit）。
+- 12月以降の赤ちゃん先生：毎月1〜20日分は Metricool。21日以降の分は Meta Business Suite（https://business.facebook.com/latest/reels_composer 、投稿先は baby_sensei_jp だけ）で日曜のパソコンの日に予約。Business Suite はページから外部の動画を取り込めないので、動画ファイルの選択だけY先生にお願いする。Y先生は無料を希望（11/29）。
+- 株先生：Buffer 無料（TikTok・インスタ kabu_sensei_jp・YouTube の3つ。1か所10件まで）。動画は GitHub の raw URL をページ内で fetch→File→input[type=file] に入れればY先生の操作なしで入る。AI-Generated はオン、YouTube タイトルは「〜 #shorts」、時間は 20:15。
+- 作り方の道具：赤ちゃん先生 akachan-sensei/generator2（make.py＝NG/OK型、mont.py＝まとめ・ランキング型）、株先生 kabu-sensei/generator（run.py＝しゃべる株先生・古くならない話）。
+- 公園の回（第15話）がいちばん回った：イヤイヤ期の外でのバトル×笑える場面を最初に×すぐまねできる一言×最後に保存用3つのコツ。この形を中心にする。
